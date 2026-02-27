@@ -1,0 +1,26 @@
+# Виртуальное окружение
+venv/
+env/
+ENV/
+
+# Файлы с секретами
+.env
+*.env
+
+# Файлы данных
+*.pkl
+*.xlsx
+*.xls
+reports/
+temp_images/
+
+# Кэш Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Логи
+*.log
+logs/

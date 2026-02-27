@@ -1,0 +1,7 @@
+ozon-bot/
+├── bot.py              # Основной код бота (финальная версия)
+├── requirements.txt    # Зависимости Python
+├── Procfile           # Команда запуска для bothost
+├── .env               # Переменные окружения (НЕ загружать в git)
+├── .gitignore         # Исключения для git
+└── README.md          # Описание проекта
